@@ -8,7 +8,7 @@ Azure DevOps Server) to the HackerOne Code platform.
 ## Pulling the image
 
 ```
-docker pull ghcr.io/pullrequestinc/proxy:<version>
+docker pull ghcr.io/pullrequestinc/hackerone-code-proxy:<version>
 ```
 
 Use the version your account team recommends, or `latest` for the most recent release.
